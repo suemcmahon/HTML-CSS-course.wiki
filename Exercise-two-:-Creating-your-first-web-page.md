@@ -62,27 +62,27 @@ This is what the final markup should look like inside your text editor:
 
 `<!DOCTYPE html>`
 
-  `<html lang="en">`
- 
-    `<head>`
+`<html lang="en">`
 
-      `<meta charset="utf-8">`
- 
-      `<title>My first web page</title>`
+  `<head>`
+    `<meta charset="utf-8">`
 
-    `</head>`
+    `<title>My first web page</title>`
 
-    `<body>`
+  `</head>`
 
-      `<h1>Welcome to my first webpage!</h1>`
+  `<body>`
 
-      `<p>This is a paragraph.</p>`
+    `<h1>Welcome to my first webpage!</h1>`
 
-      `<p>This is another paragraph.</p>`
+    `<p>This is a paragraph.</p>`
 
-      `</body>`
+    `<p>This is another paragraph.</p>`
 
-  `</html>`
+  `</body>`
+
+`</html>`
+
 
 ### Step seven
 
