@@ -61,30 +61,19 @@ Here we have added the main heading element and two paragraph elements.
 This is what the final markup should look like inside your text editor:
 
 `<!DOCTYPE html>`
-
 `<html lang="en">`
-
   `<head>`
     `<meta charset="utf-8">`
-
     `<title>My first web page</title>`
-
   `</head>`
-
   `<body>`
-
     `<h1>Welcome to my first webpage!</h1>`
-
     `<p>This is a paragraph.</p>`
-
     `<p>This is another paragraph.</p>`
-
   `</body>`
-
 `</html>`
 
-
-### Step seven
+### Step eight
 
 If you’re using Notepad on Windows:
 
