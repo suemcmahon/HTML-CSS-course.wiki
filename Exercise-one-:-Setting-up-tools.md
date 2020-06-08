@@ -24,7 +24,7 @@ Select the **Open and Save** tab, tick **Display HTML files as HTML code instead
 
 Then close the Preferences screen. The next time you create a new file in TextEdit, it will be a plain text document. 
 
-Once we have set this up, you are ready to start building your first website!
+Once you have set this up, you are ready to start building your first website!
 
 
 
